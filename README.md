@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/DenijsJoels/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E97F7&center=true&vCenter=true&width=435&lines=Cloud+%26+DevOps+Engineer;9%2B+Years+of+Industry+Experience;CKA+%7C+AWS+%7C+GCP+%7C+Terraform+Certified;Building+Scalable+Cloud+Infrastructure" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E97F7&center=true&vCenter=true&width=635&lines=Cloud+%26+DevOps+Engineer;9%2B+Years+of+Industry+Experience;CKA+%7C+AWS+%7C+GCP+%7C+Terraform+Certified;Building+Scalable+Cloud+Infrastructure" alt="Typing SVG" />
   </a>
 </p>
 
@@ -118,7 +118,6 @@ Ansible playbooks and roles for automated server provisioning, application deplo
 </tr>
 </table>
 
-> **Note:** Replace the project descriptions above with links to your actual repositories.
 
 ---
 
